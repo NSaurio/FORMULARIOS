@@ -1,5 +1,5 @@
-/*Author:DIEGO CASALLAS
-  Date:06/10/2026
+/*Author:Miguel Quintero
+  Date:07/10/2026
   Description:This is the main login funtions 
 */
 document.addEventListener('DOMContentLoaded', function () {
